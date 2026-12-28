@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="720" viewBox="0 0 342 720">
+  <title>realme GT Neo 2T — вид спереди</title>
+  <defs>
+    <linearGradient id="front-key">
+      <stop stop-color="#6c6c6c"/>
+      <stop offset=".35" stop-color="#404040"/>
+      <stop offset="1" stop-color="#242424"/>
+    </linearGradient>
+    <linearGradient id="front-edge" x2="0" y2="1">
+      <stop stop-color="#414141"/>
+      <stop offset=".42" stop-color="#454545"/>
+      <stop offset="1" stop-color="#383838"/>
+    </linearGradient>
+    <linearGradient id="front-bezel" x2="0" y2="1">
+      <stop stop-color="#242424"/>
+      <stop offset="1" stop-color="#2c2c2c"/>
+    </linearGradient>
+    <linearGradient id="screen-fill" x2="0" y2="1">
+      <stop stop-color="#2e2e2e"/>
+      <stop offset="1" stop-color="#383838"/>
+    </linearGradient>
+  </defs>
+  <g id="front-buttons" fill="url(#front-key)">
+    <rect x="3" y="223" width="6" height="45.5" rx="2.5"/>
+    <rect x="3" y="277.5" width="6" height="45.5" rx="2.5"/>
+    <rect x="333" y="271.3" width="6" height="53.1" rx="2.5"/>
+  </g>
+  <g id="front-body">
+    <rect x="6" y="6" width="330" height="708" rx="40" fill="url(#front-edge)"/>
+    <rect x="10.5" y="10.5" width="321" height="699" rx="35.5" fill="#fff" opacity=".04"/>
+    <rect x="14.29" y="14.49" width="313.42" height="691.02" rx="32.8" fill="url(#front-bezel)"/>
+    <rect id="screen" x="16.74" y="19.64" width="308.52" height="671.62" rx="30.5"
+          fill="url(#screen-fill)" stroke="#3a3a3a" stroke-width=".65"/>
+    <rect id="earpiece" x="137" y="10.2" width="68" height="2.6" rx="1.3" fill="#303030"/>
+    <circle id="front-camera" cx="48.96" cy="40.87" r="9.1" fill="#585858"/>
+  </g>
+</svg>

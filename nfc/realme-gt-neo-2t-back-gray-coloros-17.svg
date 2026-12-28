@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="720" viewBox="0 0 342 720">
+  <title>realme GT Neo 2T — вид сзади и зона NFC</title>
+  <defs>
+    <linearGradient id="back-key">
+      <stop stop-color="#6c6c6c"/>
+      <stop offset=".35" stop-color="#404040"/>
+      <stop offset="1" stop-color="#242424"/>
+    </linearGradient>
+    <linearGradient id="back-edge" x2="0" y2="1">
+      <stop stop-color="#777"/>
+      <stop offset=".42" stop-color="#707070"/>
+      <stop offset="1" stop-color="#474747"/>
+    </linearGradient>
+    <linearGradient id="back-panel" x2="0" y2="1">
+      <stop stop-color="#595959"/>
+      <stop offset="1" stop-color="#262626"/>
+    </linearGradient>
+    <linearGradient id="camera-panel" x2="0" y2="1">
+      <stop stop-color="#313131"/>
+      <stop offset="1" stop-color="#181818"/>
+    </linearGradient>
+    <linearGradient id="camera-bevel" x2="0" y2="1">
+      <stop stop-color="#919191"/>
+      <stop offset=".48" stop-color="#555"/>
+      <stop offset="1" stop-color="#1b1b1b"/>
+    </linearGradient>
+    <radialGradient id="glass">
+      <stop stop-color="#292929"/>
+      <stop offset=".55" stop-color="#0e0e0e"/>
+      <stop offset="1"/>
+    </radialGradient>
+    <radialGradient id="led">
+      <stop stop-color="#d5d5d5"/>
+      <stop offset="1" stop-color="#969696"/>
+    </radialGradient>
+  </defs>
+  <g id="back-buttons" fill="url(#back-key)" transform="translate(342 0) scale(-1 1)">
+    <rect x="3" y="223" width="6" height="45.5" rx="2.5"/>
+    <rect x="3" y="277.5" width="6" height="45.5" rx="2.5"/>
+    <rect x="333" y="271.3" width="6" height="53.1" rx="2.5"/>
+  </g>
+  <g id="back-body">
+    <rect x="6" y="6" width="330" height="708" rx="40" fill="url(#back-edge)"/>
+    <rect x="8" y="8" width="326" height="704" rx="38" fill="#222" opacity=".17"/>
+    <rect x="10" y="10" width="322" height="700" rx="36" fill="#1c1c1c" opacity=".32"/>
+    <rect x="11.5" y="11.5" width="319" height="697" rx="34.5" fill="url(#back-panel)"/>
+    <g fill="none" stroke="#bdbdbd">
+      <rect x="16" y="16" width="310" height="688" rx="30" stroke-width="9" opacity=".03"/>
+      <rect x="14" y="14" width="314" height="692" rx="32" stroke-width="5" opacity=".04"/>
+    </g>
+  </g>
+  <g id="camera-island">
+    <rect x="45.9" y="34.8" width="98.6" height="163.7" rx="17.5" fill="#222" opacity=".4"/>
+    <rect x="46" y="34" width="98.4" height="163.7" rx="17.5" fill="#494949"/>
+    <rect x="49" y="37" width="92.4" height="157.7" rx="14.5" fill="url(#camera-panel)" stroke="url(#camera-bevel)" stroke-width="2"/>
+    <g fill="url(#glass)" stroke="url(#camera-bevel)" stroke-width="1.25">
+      <circle cx="76.25" cy="62.1" r="18.2"/>
+      <circle cx="76.25" cy="116.7" r="18.2"/>
+      <circle cx="76.25" cy="171.25" r="18.2"/>
+    </g>
+    <rect id="flash" x="114.2" y="139.4" width="10.6" height="37.9" rx="5.3" fill="url(#led)"/>
+  </g>
+  <g id="realme-logo" transform="translate(58.05 639.72) rotate(-90) scale(1.51606)" fill="none" stroke="#a2a2a2" stroke-width="1.65" opacity=".55">
+    <title>realme</title>
+    <path d="M4 17.1V7H10"/>
+    <path d="M11.5 11.4H20.4C20.4 8.7 18.7 6.95 16 6.95S11.4 8.95 11.4 11.6 13.35 16.4 16.05 16.4Q18.85 16.4 20.05 14.15"/>
+    <path d="M32.1 6.2V17.1M32.1 11.65C32.1 8.95 30.15 6.95 27.5 6.95S22.85 8.95 22.85 11.65 24.9 16.4 27.5 16.4 32.1 14.4 32.1 11.65Z"/>
+    <path d="M36.1 3V17.1"/>
+    <path d="M40.15 6.2V17.1M40.15 10.5C40.15 5.85 47 5.6 47 10.25V17.1M47 10.25C47 5.7 53.8 5.65 53.8 10.25V17.1"/>
+    <path d="M56.95 11.4H65.85C65.85 8.7 64.15 6.95 61.45 6.95S56.85 8.95 56.85 11.6 58.8 16.4 61.5 16.4Q64.3 16.4 65.5 14.15"/>
+  </g>
+  <g id="nfc-zone">
+    <rect x="153" y="46" width="138" height="170" rx="22" fill="#499dff" fill-opacity=".2"
+          stroke="#429fff" stroke-width="3" stroke-dasharray="9.35 9.35"/>
+    <g id="nfc-glyph" transform="translate(222 131)">
+      <g fill="none" stroke="#429fff" stroke-width="4" stroke-linecap="round">
+        <path d="M-26.55-16.05a31 31 0 0 0 0 32.1M-17.5-10.85a19.8 19.8 0 0 0 0 21.7"/>
+        <path d="M26.55-16.05a31 31 0 0 1 0 32.1M17.5-10.85a19.8 19.8 0 0 1 0 21.7"/>
+      </g>
+      <g id="nfc-letter-n" fill="#429fff">
+        <path d="M-9.86-12.5Q-9.86-14.56-8.15-13L4.1-2.95Q4.5-2.62 4.5-2.1V1.46Q4.5 2.45 3.75 1.76L-5.67-6.8Q-6.25-7.33-6.25-6.5V1C-6.25 9.7-5.57 13.54-2.05 14.88H-6.57C-9.72 14.88-10 7.18-10 1.14Z"/>
+        <path transform="translate(1 0) rotate(180)" d="M-9.86-12.5Q-9.86-14.56-8.15-13L4.1-2.95Q4.5-2.62 4.5-2.1V1.46Q4.5 2.45 3.75 1.76L-5.67-6.8Q-6.25-7.33-6.25-6.5V1C-6.25 9.7-5.57 13.54-2.05 14.88H-6.57C-9.72 14.88-10 7.18-10 1.14Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
