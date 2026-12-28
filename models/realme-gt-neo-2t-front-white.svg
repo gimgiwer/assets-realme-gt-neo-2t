@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="467" viewBox="0 0 219 467">
+  <title>realme GT Neo 2T — вид спереди</title>
+  <defs>
+    <linearGradient id="front-metal" x2="0" y2="1">
+      <stop stop-color="#c5c7ce"/>
+      <stop offset=".04" stop-color="#73757e"/>
+      <stop offset=".1" stop-color="#f9fafe"/>
+      <stop offset=".86" stop-color="#e7e8ee"/>
+      <stop offset=".96" stop-color="#646670"/>
+      <stop offset="1" stop-color="#c7c9cf"/>
+    </linearGradient>
+    <linearGradient id="front-wallpaper" gradientUnits="userSpaceOnUse" x1="185" y1="9" x2="50" y2="452">
+      <stop stop-color="#e5e5ea"/>
+      <stop offset=".29" stop-color="#b0b1b8"/>
+      <stop offset=".68" stop-color="#595b65"/>
+      <stop offset="1" stop-color="#252731"/>
+    </linearGradient>
+  </defs>
+  <g id="front-buttons" fill="url(#front-metal)" stroke="#565961" stroke-width=".6">
+    <rect x=".3" y="143.3" width="4" height="29.4" rx="1.8"/>
+    <rect x=".3" y="179.3" width="4" height="29.4" rx="1.8"/>
+    <rect x="214.7" y="175.3" width="4" height="34.4" rx="1.8"/>
+  </g>
+  <g id="front-frame">
+    <rect x="2" width="215" height="467" rx="27" fill="#989aa1"/>
+    <rect x="3.3" y="1.6" width="212.4" height="463.8" rx="25.6" fill="#383942"/>
+    <rect x="4.8" y="3.2" width="209.4" height="460.6" rx="24.1" fill="url(#front-metal)"/>
+    <rect x="7.4" y="5.6" width="204.2" height="455.8" rx="21.5" fill="#101115" stroke="#5b5e65" stroke-width=".8"/>
+  </g>
+  <g id="earpiece">
+    <rect x="87" y="2.1" width="45" height="2.7" rx="1.35" fill="#090a0f"/>
+    <path d="M88.5 3.5h42" stroke="#40414b" stroke-dasharray=".8 1.2"/>
+  </g>
+  <rect id="screen" x="9" y="9" width="201" height="443" rx="20" fill="url(#front-wallpaper)"/>
+  <g id="front-camera">
+    <circle cx="29" cy="23" r="6" fill="#1b1e26"/>
+    <circle cx="29" cy="23" r="2.4" fill="#070b15"/>
+    <circle cx="29" cy="23" r="1.55" fill="#353c55"/>
+    <circle cx="28.4" cy="22.2" r=".65" fill="#919fc0"/>
+    <circle cx="30" cy="23.8" r=".48" fill="#c7d2ef"/>
+  </g>
+</svg>
